@@ -3,6 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NK703HT7DY"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+(function(){
+  var ref=null;try{ref=new URLSearchParams(location.search).get('ref');if(ref)sessionStorage.setItem('ref',ref);else ref=sessionStorage.getItem('ref');}catch(e){}
+  if(ref)gtag('set','user_properties',{ref:ref});
+  gtag('config','G-NK703HT7DY',ref?{ref:ref,campaign_source:ref,campaign_medium:'portfolio-link'}:{});
+})();
+</script>
 <title>Reymark Regencia · Duda web designer and developer</title>
 <meta name="description" content="Duda websites, a CRM and a website QA platform designed and built by Reymark Regencia. Remote from the Philippines, on U.S. hours.">
 <meta property="og:title" content="Reymark Regencia, Duda web designer and developer">
@@ -424,6 +435,38 @@ body.t .story .stage{position:relative}
   document.querySelectorAll('.gallery').forEach(function(g){g.querySelectorAll('a').forEach(function(a,i){a.style.setProperty('--i',i%8);});});
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -12% 0px'});
   document.querySelectorAll('.site,.gallery').forEach(function(x){io.observe(x);});
+})();
+(function(){
+  if(typeof gtag!=='function') return;
+  // which sections were seen (once each)
+  if('IntersectionObserver' in window){
+    var seen={};
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){var id=e.target.id;if(e.isIntersecting&&!seen[id]){seen[id]=1;gtag('event','section_view',{section:id});}});},{threshold:.25});
+    document.querySelectorAll('section[id]').forEach(function(x){io.observe(x);});
+  }
+  // scroll stories: how far each was watched
+  document.querySelectorAll('.story[data-story]').forEach(function(st){
+    var key=st.getAttribute('data-story'),sent={};
+    addEventListener('scroll',function(){
+      var r=st.getBoundingClientRect(),span=r.height-innerHeight;if(span<=0)return;
+      var p=Math.max(0,Math.min(1,-r.top/span));
+      [50,100].forEach(function(m){if(p*100>=m-2&&!sent[m]){sent[m]=1;gtag('event','story_progress',{story:key,percent:m});}});
+    },{passive:true});
+  });
+  // video plays
+  document.querySelectorAll('video').forEach(function(v){
+    var src=(v.querySelector('source')||v).getAttribute('src')||'video',once=0;
+    v.addEventListener('play',function(){if(!once){once=1;gtag('event','video_play',{video:src});}});
+  });
+  // CV downloads, site links, email and LinkedIn
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a');if(!a)return;
+    var h=a.getAttribute('href')||'';
+    if(/\.pdf$/i.test(h)) gtag('event','cv_download',{file:h});
+    else if(/^mailto:/i.test(h)) gtag('event','email_click');
+    else if(/linkedin\.com/i.test(h)) gtag('event','linkedin_click');
+    else if(a.classList.contains('link')||a.closest('.more')) gtag('event','open_site',{site:(a.closest('.site')&&a.closest('.site').querySelector('h3')?a.closest('.site').querySelector('h3').textContent:a.textContent).trim()});
+  });
 })();
 </script>
 </body>
