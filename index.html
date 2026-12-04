@@ -3,447 +3,305 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reymark Regencia · Duda Web Designer &amp; Developer · Portfolio</title>
-<meta name="description" content="Duda websites designed and built by Reymark Regencia: custom CSS and JavaScript, custom widgets, QA and on-page SEO for U.S. businesses.">
-<meta property="og:title" content="Reymark Regencia · Duda Web Designer & Developer">
-<meta property="og:description" content="Selected Duda websites, custom code and the Duda tools I built.">
+<title>Reymark Regencia · Duda web designer and developer</title>
+<meta name="description" content="Duda websites, a CRM and a website QA platform designed and built by Reymark Regencia. Remote from the Philippines, on U.S. hours.">
+<meta property="og:title" content="Reymark Regencia, Duda web designer and developer">
+<meta property="og:description" content="Duda sites, built and checked. Plus the CRM and QA tools behind them.">
 <meta property="og:image" content="img/southlake-desktop.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#19273C;--blue:#3C6DF0;--ink:#2f3540;--muted:#6B7280;--line:#E4E7EC;--soft:#F4F6FB;--chip:#EEF2FB}
+:root{--co:#2643E9;--co2:#1C34C9;--ink:#0F1A3D;--sky:#DDE3FF;--mute:#4A5578;--soft:#F2F4FF;--line:#E1E5F5;--live:#127A3A}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:"Open Sans",system-ui,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
-a{color:var(--blue)}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;color:var(--navy);margin:0}
-
-/* header */
-.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.brand{font-family:Montserrat,sans-serif;font-weight:800;color:var(--navy);text-decoration:none;letter-spacing:.3px}
-.nav a{margin-left:22px;color:var(--ink);text-decoration:none;font-weight:600;font-size:14px}
-.nav a:hover{color:var(--blue)}
-@media (max-width:640px){.nav a:not(.btn-sm){display:none}}
-.btn-sm{background:var(--blue);color:#fff!important;padding:7px 14px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);font-size:17px;line-height:1.6;background:#fff}
+a{color:var(--co)}
+a:focus-visible,button:focus-visible{outline:3px solid #FFC93C;outline-offset:3px;border-radius:6px}
+.w{max-width:1240px;margin:0 auto;padding:0 40px}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.4px;margin:0}
+h3{margin:0}
 
 /* hero */
-.hero{padding:64px 0 40px;background:linear-gradient(180deg,var(--soft),#fff)}
-.hero h1{font-size:clamp(30px,4.6vw,48px);line-height:1.1;font-weight:800}
-.hero .role{font-family:Montserrat,sans-serif;font-weight:700;color:var(--blue);font-size:clamp(16px,2vw,20px);margin:12px 0 16px}
-.hero p{max-width:720px;font-size:17px;margin:0 0 22px}
-.cta{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-block;padding:11px 18px;border-radius:8px;font-weight:700;text-decoration:none;font-size:15px}
-.btn.primary{background:var(--blue);color:#fff}
-.btn.ghost{border:1.5px solid var(--navy);color:var(--navy)}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
-.fact{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
-.fact b{display:block;font-family:Montserrat,sans-serif;font-size:22px;color:var(--navy)}
-.fact span{font-size:13px;color:var(--muted)}
-@media (max-width:760px){.facts{grid-template-columns:repeat(2,1fr)}}
+.hero{background:var(--co);color:#fff;position:relative;overflow:hidden;min-height:820px}
+.hero .w{position:relative;z-index:2}
+nav{display:flex;justify-content:space-between;align-items:center;height:80px}
+nav .me{font-weight:700;color:#fff;text-decoration:none}
+nav .links a{color:#fff;opacity:.88;margin-left:26px;text-decoration:none;font-size:15px;font-weight:600}
+nav .links a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.hero h1{font-size:clamp(64px,9.2vw,132px);line-height:.92;margin:76px 0 0;max-width:640px}
+.hero p{max-width:470px;font-size:19px;color:var(--sky);margin:28px 0 30px}
+.btn{display:inline-block;font-weight:700;padding:14px 22px;border-radius:999px;text-decoration:none;margin:0 10px 10px 0;font-size:16px}
+.btn.solid{background:#fff;color:var(--co)}
+.btn.ghost{color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.6)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 2px #fff}
+.wall{position:absolute;right:-260px;top:70px;width:820px;transform:rotate(-8deg);display:grid;grid-template-columns:1fr 1fr;gap:18px;z-index:1}
+.wall img{width:100%;display:block;border-radius:10px;box-shadow:0 24px 50px rgba(5,10,40,.45);margin-bottom:18px}
+.wall .c2{margin-top:120px}
+#wall3d{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;display:block}
+.hero.webgl .wall{display:none}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,var(--co) 30%,rgba(38,67,233,0) 58%)}
+@media (max-width:1100px){.wall{right:-420px;opacity:.55}}
+@media (max-width:760px){.hero{min-height:0;padding-bottom:50px}.wall{display:none}nav .links a:not(:last-child){display:none}}
+
+/* strip */
+.strip{background:var(--ink);color:#C9D1F5;padding:22px 0;font-size:15px}
+.strip .w{display:flex;gap:14px 40px;align-items:center;flex-wrap:wrap}
+.strip b{color:#fff;font-weight:600}
 
 /* sections */
-section{padding:56px 0}
-.kicker{font-family:Montserrat,sans-serif;font-weight:700;font-size:13px;letter-spacing:1.4px;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
-h2{font-size:clamp(24px,3vw,32px);font-weight:800;margin-bottom:10px}
-.lead{color:var(--muted);max-width:720px;margin:0 0 28px}
+section{padding:96px 0}
+.head{max-width:760px;margin-bottom:46px}
+.head h2{font-size:clamp(44px,5.6vw,72px);line-height:.98;margin-bottom:14px}
+.head p{margin:0;color:var(--mute);font-size:18px}
 
-/* work grid */
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
-@media (max-width:860px){.grid{grid-template-columns:1fr}}
-.card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
-.card:hover{box-shadow:0 12px 30px rgba(25,39,60,.10);transform:translateY(-2px)}
-.shots{position:relative;background:var(--soft);padding:18px 18px 0;aspect-ratio:16/10.6;overflow:hidden}
-.shots .desk{width:84%;border-radius:8px 8px 0 0;box-shadow:0 6px 20px rgba(0,0,0,.18);display:block}
-.shots .mob{position:absolute;right:16px;bottom:-30px;width:25%;border-radius:14px;border:4px solid #1d2230;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-.body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
-.body h3{font-size:19px;font-weight:700}
-.meta{font-size:13px;color:var(--muted)}
-.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:2px}
-.tag.live{background:#E6F6EC;color:#127A3A}
-.tag.prev{background:var(--chip);color:var(--navy)}
-.pills{display:flex;flex-wrap:wrap;gap:6px}
-.pill{font-size:12.5px;font-weight:600;background:var(--chip);color:var(--navy);padding:3px 9px;border-radius:5px}
-.body .view{margin-top:auto;font-weight:700;text-decoration:none}
-.body .view:hover{text-decoration:underline}
+/* sites */
+.site{display:grid;grid-template-columns:1.5fr 1fr;gap:56px;align-items:center;margin-bottom:84px}
+.site.flip{grid-template-columns:1fr 1.5fr}
+.site.flip .shots{order:2}
+.shots{position:relative;background:var(--soft);border-radius:18px;padding:34px 34px 0}
+.shots .desk{display:block;width:84%;border-radius:8px 8px 0 0;box-shadow:0 18px 40px rgba(15,26,61,.18)}
+.shots .mob{position:absolute;right:26px;bottom:-28px;width:24%;border-radius:16px;border:5px solid var(--ink);box-shadow:0 14px 30px rgba(15,26,61,.3)}
+.txt h3{font-size:30px;line-height:1.15;margin:8px 0 4px;letter-spacing:-.3px}
+.txt .where{color:var(--mute);margin:0 0 14px;font-size:15px}
+.txt p{margin:0 0 18px}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--soft);color:var(--co)}
+.tag.live{background:#E4F5EA;color:var(--live)}
+.link{font-weight:700;text-decoration:none;border-bottom:2px solid currentColor}
+.more{border-top:1px solid var(--line);padding-top:28px}
+.more h3{font-size:20px;margin-bottom:12px}
+.more ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 40px}
+.more li a{font-weight:600;text-decoration:none}.more li span{color:var(--mute);font-size:15px}
+@media (max-width:900px){.site,.site.flip{grid-template-columns:1fr;gap:40px}.site.flip .shots{order:0}.more ul{grid-template-columns:1fr}}
 
-/* more list */
-.more{margin-top:30px;border-top:1px solid var(--line);padding-top:20px}
-.more ul{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:8px 28px}
-@media (max-width:700px){.more ul{grid-template-columns:1fr}}
-.more li a{font-weight:600;text-decoration:none}
-.more li span{color:var(--muted);font-size:14px}
-
-/* crm */
-.crm{background:#141a2e;color:#cfd6e6}
-.crm h2,.crm h3{color:#fff}
-.crm .kicker{color:#ff8a8a}
-.crm .lead{color:#aab4c8}
-.crm-top{display:grid;grid-template-columns:1.35fr 1fr;gap:32px;align-items:start}
-@media (max-width:900px){.crm-top{grid-template-columns:1fr}}
-.player{border-radius:14px;overflow:hidden;background:#000;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+/* apps */
+.app{background:var(--ink);color:#D6DCF2}
+.app.light{background:var(--soft);color:var(--ink)}
+.app .head h2{color:#fff}.app.light .head h2{color:var(--ink)}
+.app .head p{color:#A9B3D6}.app.light .head p{color:var(--mute)}
+.top{display:grid;grid-template-columns:1.35fr 1fr;gap:36px;align-items:start}
+.player{border-radius:16px;overflow:hidden;background:#000;box-shadow:0 20px 44px rgba(0,0,0,.35)}
 .player video{display:block;width:100%;height:auto}
-.crm ul.points{margin:0;padding-left:18px}
-.crm ul.points li{margin-bottom:8px}
-.crm ul.points b{color:#fff}
-.stack{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 6px}
-.stack span{font-size:12.5px;font-weight:600;background:rgba(255,255,255,.08);color:#e7ecf6;padding:3px 9px;border-radius:5px;border:1px solid rgba(255,255,255,.12)}
-.note{font-size:13px;color:#8e98ad;margin-top:10px}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
-@media (max-width:860px){.gallery{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:520px){.gallery{grid-template-columns:1fr}}
-.gallery a{display:block;border-radius:10px;overflow:hidden;background:#1d2440;border:1px solid rgba(255,255,255,.08);transition:transform .2s,border-color .2s}
-.gallery a:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.3)}
-.gallery img{display:block;width:100%;height:auto}
-.clips{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:32px}
-@media (max-width:760px){.clips{grid-template-columns:1fr}}
-.clip h3{font-size:16px;margin:0 0 8px}
-.clip video{width:100%;border-radius:10px;display:block;background:#000}
-dialog.lb{border:none;padding:0;background:transparent;max-width:min(1200px,94vw)}
-dialog.lb::backdrop{background:rgba(8,10,20,.85)}
-dialog.lb img{display:block;width:100%;height:auto;border-radius:10px}
-dialog.lb button{position:absolute;top:8px;right:8px;background:#fff;border:none;border-radius:999px;width:36px;height:36px;font-size:20px;cursor:pointer}
-
-/* tools */
-.tools ul.points{margin:0;padding-left:18px}
-.tools ul.points li{margin-bottom:8px}
-.tools ul.points b{color:var(--navy)}
-.tools .stack span{background:var(--chip);color:var(--navy);border-color:var(--line)}
-.tools .gallery a{background:#fff;border-color:var(--line)}
-.tools .gallery a:hover{border-color:var(--blue)}
+.points{margin:0;padding-left:18px}.points li{margin-bottom:10px}
+.app .points b{color:#fff}.app.light .points b{color:var(--ink)}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.stack span{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.1);color:#fff}
+.app.light .stack span{background:#fff;color:var(--co);box-shadow:inset 0 0 0 1px var(--line)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
 .gallery.g4{grid-template-columns:repeat(4,1fr)}
-@media (max-width:1000px){.gallery.g4{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:760px){.gallery.g4{grid-template-columns:repeat(2,1fr)}}
-.tools{background:var(--soft)}
-.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-@media (max-width:860px){.tgrid{grid-template-columns:1fr}}
-.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
-.tool h3{font-size:19px;margin-bottom:4px}
-.tool .meta{margin-bottom:10px}
-.tool ul{margin:0;padding-left:18px}
-.tool li{margin-bottom:6px}
+.gallery a{display:block;border-radius:10px;overflow:hidden;background:#19254d;outline-offset:3px}
+.app.light .gallery a{background:#fff;box-shadow:0 0 0 1px var(--line)}
+.gallery img{display:block;width:100%;height:auto;transition:transform .25s}
+.gallery a:hover img{transform:scale(1.03)}
+@media (prefers-reduced-motion:reduce){.gallery img{transition:none}}
+.clips{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:36px}
+.clips h3{font-size:16px;margin-bottom:8px;color:#fff}
+.clips video{width:100%;border-radius:10px;display:block;background:#000}
+.note{font-size:14px;margin-top:14px;opacity:.75}
+.widget{margin-top:46px;background:#fff;border-radius:16px;padding:26px 28px;box-shadow:0 0 0 1px var(--line)}
+.widget h3{font-size:22px}.widget p{margin:6px 0 0;color:var(--mute)}
+@media (max-width:1000px){.top{grid-template-columns:1fr}.gallery.g4{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:700px){.gallery,.gallery.g4{grid-template-columns:repeat(2,1fr)}.clips{grid-template-columns:1fr}}
 
-/* experience + skills */
-.two{display:grid;grid-template-columns:1.1fr .9fr;gap:40px}
-@media (max-width:860px){.two{grid-template-columns:1fr}}
-.job{padding:12px 0;border-bottom:1px solid var(--line)}
+/* experience */
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:60px}
+.job{padding:16px 0;border-bottom:1px solid var(--line)}
 .job:last-child{border-bottom:none}
-.job b{font-family:Montserrat,sans-serif;color:var(--navy)}
-.job .meta{display:block}
-.skillrow{margin-bottom:14px}
-.skillrow h4{margin:0 0 6px;font-family:Montserrat,sans-serif;font-size:14px;color:var(--navy)}
+.job h3{font-size:18px}.job .when{color:var(--mute);font-size:15px;display:block;margin-bottom:4px}
+.skill{margin-bottom:18px}.skill h3{font-size:15px;margin-bottom:8px;color:var(--mute);font-weight:600}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pills span{font-size:14px;font-weight:600;background:var(--soft);color:var(--ink);padding:4px 10px;border-radius:999px}
+@media (max-width:900px){.two{grid-template-columns:1fr}}
 
 /* contact */
-.contact{background:var(--navy);color:#dfe5ef;text-align:center}
-.contact h2{color:#fff}
-.contact p{margin:0 auto 22px;max-width:620px}
-.contact .btn.primary{background:#fff;color:var(--navy)}
-.contact .btn.ghost{border-color:#fff;color:#fff}
-.contact .cta{justify-content:center}
-footer{text-align:center;font-size:13px;color:var(--muted);padding:18px 0}
+.contact{background:var(--co);color:#fff}
+.contact .head h2{color:#fff}.contact .head p{color:var(--sky)}
+footer{background:var(--ink);color:#A9B3D6;font-size:14px;padding:22px 0}
+
+/* lightbox */
+dialog.lb{border:none;padding:0;background:transparent;max-width:min(1200px,94vw)}
+dialog.lb::backdrop{background:rgba(8,12,30,.88)}
+dialog.lb img{display:block;width:100%;height:auto;border-radius:10px}
+dialog.lb button{position:absolute;top:10px;right:10px;background:#fff;color:var(--ink);border:none;border-radius:999px;width:38px;height:38px;font-size:22px;cursor:pointer}
 </style>
 </head>
 <body>
 
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#">REYMARK REGENCIA</a>
-    <nav class="nav">
-      <a href="#work">Websites</a>
-      <a href="#crm">CRM</a>
-      <a href="#tools">Auditor</a>
-      <a href="#experience">Experience</a>
-      <a class="btn-sm" href="#contact">Contact</a>
-    </nav>
+<header class="hero">
+  <canvas id="wall3d" aria-hidden="true"></canvas>
+  <div class="wall" aria-hidden="true">
+    <div><img src="img/southlake-desktop.jpg" alt=""><img src="img/highline-desktop.jpg" alt=""><img src="img/reeds-desktop.jpg" alt=""></div>
+    <div class="c2"><img src="img/waxed-desktop.jpg" alt=""><img src="img/allamerican-desktop.jpg" alt=""><img src="img/chicago-desktop.jpg" alt=""></div>
+  </div>
+  <div class="w">
+    <nav><a class="me" href="#">Reymark Regencia</a><div class="links"><a href="#websites">Websites</a><a href="#crm">CRM</a><a href="#auditor">Auditor</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
+    <h1>Duda sites, built and checked.</h1>
+    <p>Web designer and developer for U.S. agencies since 2014. Custom code, custom widgets and careful QA, delivered on U.S. hours from the Philippines.</p>
+    <a class="btn solid" href="#websites">See the work</a><a class="btn ghost" href="Reymark-Regencia-CV-Duda.pdf" target="_blank" rel="noopener">Download CV</a>
   </div>
 </header>
 
-<div class="hero">
-  <div class="wrap">
-    <h1>I design and build Duda websites for U.S. businesses.</h1>
-    <div class="role">Duda Web Designer &amp; Developer · 9+ years · Remote (Philippines, works U.S. hours)</div>
-    <p>Six years in high-volume website production at Personiv/Thryv, up to Senior Website Supervisor, then six years as a freelance Duda developer for U.S. agencies. I customize Duda with hand-written CSS and JavaScript, build custom widgets, and QA every page before launch.</p>
-    <div class="cta">
-      <a class="btn primary" href="#work">See the websites</a>
-      <a class="btn ghost" href="Reymark-Regencia-CV-Duda.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
-    </div>
-    <div class="facts">
-      <div class="fact"><b>9+ yrs</b><span>building websites for U.S. clients</span></div>
-      <div class="fact"><b>100+</b><span>Duda websites built</span></div>
-      <div class="fact"><b>~700</b><span>Duda sites monitored by my Website Auditor</span></div>
-      <div class="fact"><b>250</b><span>client sites running my Duda widget</span></div>
-    </div>
-  </div>
-</div>
+<div class="strip"><div class="w"><span>Built for</span><b>Chicago Auto Pros</b><b>South Lake Tattoo</b><b>All American Window Tinting</b><b>Waxed Wraps</b><b>Highline Shine</b><b>Reeds Auto Detailing</b></div></div>
 
-<section id="work">
-  <div class="wrap">
-    <div class="kicker">Selected work</div>
-    <h2>Duda websites</h2>
-    <p class="lead">Desktop and mobile views of six sites I built. Each card lists what I custom-built on top of Duda. Preview links open the site exactly as it was handed over.</p>
+<section id="websites">
+  <div class="w">
+    <div class="head"><h2>Recent Duda builds</h2><p>Six years in high-volume production at Personiv/Thryv, then six years freelancing for U.S. agencies. Each site below has custom CSS and JavaScript on top of Duda, and was checked on desktop, tablet and phone before launch.</p></div>
+<article class="site">
+  <div class="shots"><img class="desk" src="img/chicago-desktop.jpg" alt="Chicago Auto Pros website on desktop" loading="lazy"><img class="mob" src="img/chicago-mobile.jpg" alt="Chicago Auto Pros website on a phone" loading="lazy"></div>
+  <div class="txt"><span class="tag live">Live site</span><h3>Chicago Auto Pros</h3><p class="where">Paint protection, ceramic coating and tint in Chicago</p><p>A full redesign to match the shop's updated brand, with custom styling and JavaScript animations.</p><a class="link" href="https://www.chicagoautopros.com/" target="_blank" rel="noopener">Open the site</a></div>
+</article>
+<article class="site flip">
+  <div class="shots"><img class="desk" src="img/southlake-desktop.jpg" alt="South Lake Tattoo website on desktop" loading="lazy"><img class="mob" src="img/southlake-mobile.jpg" alt="South Lake Tattoo website on a phone" loading="lazy"></div>
+  <div class="txt"><span class="tag">Preview</span><h3>South Lake Tattoo</h3><p class="where">Tattoo studio</p><p>A dark custom theme with animated CSS smoke across the banner, plus artist, booking and deposit pages.</p><a class="link" href="https://my.duda.co/site/d4e4e448/home?preview=true" target="_blank" rel="noopener">Open the site</a></div>
+</article>
+<article class="site">
+  <div class="shots"><img class="desk" src="img/allamerican-desktop.jpg" alt="All American Window Tinting website on desktop" loading="lazy"><img class="mob" src="img/allamerican-mobile.jpg" alt="All American Window Tinting website on a phone" loading="lazy"></div>
+  <div class="txt"><span class="tag">Preview</span><h3>All American Window Tinting</h3><p class="where">Window tint and paint protection in Fort Worth, TX</p><p>Gold on dark, with custom design patterns, a custom header and an animated menu icon.</p><a class="link" href="https://8bitcreative.responsivesiteeditor.com/site/738b9d68/?preview=true" target="_blank" rel="noopener">Open the site</a></div>
+</article>
+<article class="site flip">
+  <div class="shots"><img class="desk" src="img/waxed-desktop.jpg" alt="Waxed Wraps website on desktop" loading="lazy"><img class="mob" src="img/waxed-mobile.jpg" alt="Waxed Wraps website on a phone" loading="lazy"></div>
+  <div class="txt"><span class="tag">Preview</span><h3>Waxed Wraps</h3><p class="where">Ceramic coating, wraps and detailing in Las Vegas</p><p>Blue and yellow on dark, with a custom mouse pointer in JavaScript and angled CSS buttons.</p><a class="link" href="https://8bitcreative.responsivesiteeditor.com/site/e8dcae41/?preview=true" target="_blank" rel="noopener">Open the site</a></div>
+</article>
+<article class="site">
+  <div class="shots"><img class="desk" src="img/highline-desktop.jpg" alt="Highline Shine website on desktop" loading="lazy"><img class="mob" src="img/highline-mobile.jpg" alt="Highline Shine website on a phone" loading="lazy"></div>
+  <div class="txt"><span class="tag">Preview</span><h3>Highline Shine</h3><p class="where">Vehicle detailing in Middletown, PA</p><p>Blue and red dark theme with a moving CSS gradient and a floating social bar.</p><a class="link" href="https://8bitcreative.responsivesiteeditor.com/site/2215e2b9/home?preview=true" target="_blank" rel="noopener">Open the site</a></div>
+</article>
+<article class="site flip">
+  <div class="shots"><img class="desk" src="img/reeds-desktop.jpg" alt="Reeds Auto Detailing website on desktop" loading="lazy"><img class="mob" src="img/reeds-mobile.jpg" alt="Reeds Auto Detailing website on a phone" loading="lazy"></div>
+  <div class="txt"><span class="tag">Preview</span><h3>Reeds Auto Detailing</h3><p class="where">Ceramic coating and detailing in Cabot, AR</p><p>Light gold theme with a custom header, angled section shapes and a custom menu.</p><a class="link" href="https://8bitcreative.responsivesiteeditor.com/site/5f69ef84/home?preview=true" target="_blank" rel="noopener">Open the site</a></div>
+</article>
 
-    <div class="grid">
-
-      <article class="card">
-        <div class="shots">
-          <img class="desk" src="img/chicago-desktop.jpg" alt="Chicago Auto Pros website, desktop view" loading="lazy">
-          <img class="mob" src="img/chicago-mobile.jpg" alt="Chicago Auto Pros website, mobile view" loading="lazy">
-        </div>
-        <div class="body">
-          <h3>Chicago Auto Pros <span class="tag live">Live site</span></h3>
-          <div class="meta">Paint protection, ceramic coating &amp; tint · Chicago, IL</div>
-          <p style="margin:0">Website redesign to match the shop's updated brand, with custom styling and animations.</p>
-          <div class="pills"><span class="pill">Redesign</span><span class="pill">Custom CSS</span><span class="pill">JavaScript animations</span></div>
-          <a class="view" href="https://www.chicagoautopros.com/" target="_blank" rel="noopener">View site →</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="shots">
-          <img class="desk" src="img/southlake-desktop.jpg" alt="South Lake Tattoo website, desktop view" loading="lazy">
-          <img class="mob" src="img/southlake-mobile.jpg" alt="South Lake Tattoo website, mobile view" loading="lazy">
-        </div>
-        <div class="body">
-          <h3>South Lake Tattoo <span class="tag prev">Preview</span></h3>
-          <div class="meta">Tattoo studio</div>
-          <p style="margin:0">Custom dark design with an animated smoke effect on the banner, artist pages and booking flow.</p>
-          <div class="pills"><span class="pill">Custom design</span><span class="pill">CSS smoke effect</span><span class="pill">Booking &amp; deposit pages</span></div>
-          <a class="view" href="https://my.duda.co/site/d4e4e448/home?preview=true" target="_blank" rel="noopener">View site →</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="shots">
-          <img class="desk" src="img/allamerican-desktop.jpg" alt="All American Window Tinting website, desktop view" loading="lazy">
-          <img class="mob" src="img/allamerican-mobile.jpg" alt="All American Window Tinting website, mobile view" loading="lazy">
-        </div>
-        <div class="body">
-          <h3>All American Window Tinting <span class="tag prev">Preview</span></h3>
-          <div class="meta">Window tint &amp; paint protection · Fort Worth, TX</div>
-          <p style="margin:0">Gold-on-dark theme with custom design patterns, a custom header and an animated burger menu icon.</p>
-          <div class="pills"><span class="pill">Custom header</span><span class="pill">CSS patterns</span><span class="pill">JS burger icon</span></div>
-          <a class="view" href="https://8bitcreative.responsivesiteeditor.com/site/738b9d68/?preview=true" target="_blank" rel="noopener">View site →</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="shots">
-          <img class="desk" src="img/waxed-desktop.jpg" alt="Waxed Wraps website, desktop view" loading="lazy">
-          <img class="mob" src="img/waxed-mobile.jpg" alt="Waxed Wraps website, mobile view" loading="lazy">
-        </div>
-        <div class="body">
-          <h3>Waxed Wraps <span class="tag prev">Preview</span></h3>
-          <div class="meta">Ceramic coating, wraps &amp; detailing · Las Vegas, NV</div>
-          <p style="margin:0">Blue and yellow dark theme with a custom mouse pointer and angled custom buttons.</p>
-          <div class="pills"><span class="pill">Custom cursor (JS)</span><span class="pill">Custom buttons (CSS)</span><span class="pill">Dark theme</span></div>
-          <a class="view" href="https://8bitcreative.responsivesiteeditor.com/site/e8dcae41/?preview=true" target="_blank" rel="noopener">View site →</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="shots">
-          <img class="desk" src="img/highline-desktop.jpg" alt="Highline Shine website, desktop view" loading="lazy">
-          <img class="mob" src="img/highline-mobile.jpg" alt="Highline Shine website, mobile view" loading="lazy">
-        </div>
-        <div class="body">
-          <h3>Highline Shine <span class="tag prev">Preview</span></h3>
-          <div class="meta">Vehicle detailing · Middletown, PA</div>
-          <p style="margin:0">Blue and red dark theme with a moving gradient effect and a floating social bar.</p>
-          <div class="pills"><span class="pill">Animated gradient (CSS)</span><span class="pill">Dark theme</span><span class="pill">Social bar</span></div>
-          <a class="view" href="https://8bitcreative.responsivesiteeditor.com/site/2215e2b9/home?preview=true" target="_blank" rel="noopener">View site →</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="shots">
-          <img class="desk" src="img/reeds-desktop.jpg" alt="Reeds Auto Detailing website, desktop view" loading="lazy">
-          <img class="mob" src="img/reeds-mobile.jpg" alt="Reeds Auto Detailing website, mobile view" loading="lazy">
-        </div>
-        <div class="body">
-          <h3>Reeds Auto Detailing <span class="tag prev">Preview</span></h3>
-          <div class="meta">Ceramic coating &amp; detailing · Cabot, AR</div>
-          <p style="margin:0">Light gold theme with a custom header, angled section shapes and a custom burger menu.</p>
-          <div class="pills"><span class="pill">Custom header</span><span class="pill">CSS shapes</span><span class="pill">JS menu</span></div>
-          <a class="view" href="https://8bitcreative.responsivesiteeditor.com/site/5f69ef84/home?preview=true" target="_blank" rel="noopener">View site →</a>
-        </div>
-      </article>
-
-    </div>
-
-    <div class="more">
-      <h3 style="font-size:17px">More Duda builds</h3>
-      <ul>
-        <li><a href="https://8bitcreative.responsivesiteeditor.com/site/43d3cb6d/home?preview=true" target="_blank" rel="noopener">Shine Detailing</a> <span>· custom section dividers (SVG + CSS)</span></li>
-        <li><a href="https://8bitcreative.responsivesiteeditor.com/site/63a710f2/?preview=true" target="_blank" rel="noopener">Mike Details</a> <span>· gradients and design patterns (CSS)</span></li>
-        <li><a href="https://8bitcreative.responsivesiteeditor.com/site/2fa752e0/?preview=true" target="_blank" rel="noopener">Deluxe Auto Detailing</a> <span>· red dark theme, custom patterns</span></li>
-        <li><a href="https://8bitcreative.responsivesiteeditor.com/site/5f5f4153/?preview=true" target="_blank" rel="noopener">Precision Auto Aesthetics</a> <span>· custom banner (CSS + JS)</span></li>
-        <li><a href="https://preview.yourpreview.site/site/20321708/?preview=true" target="_blank" rel="noopener">Reseller</a> <span>· template design, heavy CSS + JS customization</span></li>
-        <li><a href="https://chilconsulting.responsivesiteeditor.com/site/c66ac0e1/?preview=true" target="_blank" rel="noopener">Hue Light</a> <span>· custom product layouts</span></li>
-      </ul>
-    </div>
+    <div class="more"><h3>More Duda builds</h3><ul>
+      <li><a href="https://8bitcreative.responsivesiteeditor.com/site/43d3cb6d/home?preview=true" target="_blank" rel="noopener">Shine Detailing</a> <span>custom section dividers in SVG and CSS</span></li>
+      <li><a href="https://8bitcreative.responsivesiteeditor.com/site/63a710f2/?preview=true" target="_blank" rel="noopener">Mike Details</a> <span>gradients and design patterns in CSS</span></li>
+      <li><a href="https://8bitcreative.responsivesiteeditor.com/site/2fa752e0/?preview=true" target="_blank" rel="noopener">Deluxe Auto Detailing</a> <span>red dark theme with custom patterns</span></li>
+      <li><a href="https://8bitcreative.responsivesiteeditor.com/site/5f5f4153/?preview=true" target="_blank" rel="noopener">Precision Auto Aesthetics</a> <span>custom banner in CSS and JavaScript</span></li>
+      <li><a href="https://preview.yourpreview.site/site/20321708/?preview=true" target="_blank" rel="noopener">Reseller</a> <span>template design, heavy CSS and JavaScript</span></li>
+      <li><a href="https://chilconsulting.responsivesiteeditor.com/site/c66ac0e1/?preview=true" target="_blank" rel="noopener">Hue Light</a> <span>custom product layouts</span></li>
+    </ul></div>
   </div>
 </section>
 
-<section id="crm" class="crm">
-  <div class="wrap">
-    <div class="kicker">App I built</div>
-    <h2>Reymark CRM</h2>
-    <p class="lead">A multi-tenant sales CRM for auto-detailing shops, which I designed and built end to end. Client project: shop names, customers and numbers below are changed.</p>
-
-    <div class="crm-top">
-      <div class="player">
-        <video controls preload="none" playsinline poster="img/crm/commercial-poster.jpg">
-          <source src="video/crm-commercial.mp4" type="video/mp4">
-        </video>
-      </div>
+<section id="crm" class="app">
+  <div class="w">
+    <div class="head"><h2>And the tools behind them</h2><p>Reymark CRM is a multi-tenant sales CRM for auto-detailing shops that I designed and built end to end. It's a client project, so the shop names, customers and numbers shown are changed.</p></div>
+    <div class="top">
+      <div class="player"><video controls preload="none" playsinline poster="img/crm/commercial-poster.jpg"><source src="video/crm-commercial.mp4" type="video/mp4"></video></div>
       <div>
         <ul class="points">
           <li><b>Every shop is its own tenant.</b> Postgres row-level security keeps each shop's data private.</li>
           <li><b>One inbox for every channel:</b> texts, email, chat, calls and website forms in one thread.</li>
-          <li><b>Live pipeline</b> that shows who is waiting on a reply and how late it is.</li>
+          <li><b>A live pipeline</b> that shows who is waiting on a reply, and how late.</li>
           <li><b>Bookings and calendars</b> with confirmations and no-shows.</li>
-          <li><b>Lead attribution reports:</b> which channels bring leads and revenue.</li>
-          <li><b>Visual automation builder:</b> webhooks, CRM changes and schedules start flows, e.g. syncing contacts and vehicles with GoHighLevel.</li>
-          <li><b>System health every 15 minutes:</b> database, storage, connections and AI spend against limits, with email alerts.</li>
+          <li><b>Lead attribution reports</b> showing which channels bring leads and revenue.</li>
+          <li><b>A visual automation builder</b> where webhooks, CRM changes and schedules start flows, such as syncing contacts and vehicles with GoHighLevel.</li>
+          <li><b>System health every 15 minutes</b> for the database, storage, connections and AI spend, with email alerts.</li>
         </ul>
-        <div class="stack"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Supabase / Postgres</span><span>Vercel</span><span>Webhooks &amp; APIs</span><span>GoHighLevel</span></div>
+        <div class="stack"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Supabase</span><span>Postgres</span><span>Vercel</span><span>Webhooks and APIs</span><span>GoHighLevel</span></div>
       </div>
     </div>
-
     <div class="gallery">
-      <a href="img/crm/01-admin-dashboard.jpg" data-lb><img src="img/crm/01-admin-dashboard-sm.jpg" alt="Admin dashboard: every shop at a glance" loading="lazy"></a>
-      <a href="img/crm/03-multi-tenant-shops.jpg" data-lb><img src="img/crm/03-multi-tenant-shops-sm.jpg" alt="Shops list: every shop is its own tenant" loading="lazy"></a>
-      <a href="img/crm/02-system-monitoring.jpg" data-lb><img src="img/crm/02-system-monitoring-sm.jpg" alt="System health checks every 15 minutes" loading="lazy"></a>
-      <a href="img/crm/04-pipeline.jpg" data-lb><img src="img/crm/04-pipeline-sm.jpg" alt="Pipeline: see who's waiting on a reply" loading="lazy"></a>
-      <a href="img/crm/05-job-page.jpg" data-lb><img src="img/crm/05-job-page-sm.jpg" alt="Job page: everything about a job on one page" loading="lazy"></a>
-      <a href="img/crm/06-inbox.jpg" data-lb><img src="img/crm/06-inbox-sm.jpg" alt="Inbox: one inbox for every channel" loading="lazy"></a>
-      <a href="img/crm/07-calendar.jpg" data-lb><img src="img/crm/07-calendar-sm.jpg" alt="Calendar: bookings across calendars" loading="lazy"></a>
-      <a href="img/crm/08-reports.jpg" data-lb><img src="img/crm/08-reports-sm.jpg" alt="Reports: which channels bring the money" loading="lazy"></a>
-      <a href="img/crm/09-automation-builder.jpg" data-lb><img src="img/crm/09-automation-builder-sm.jpg" alt="Visual automation builder" loading="lazy"></a>
+<a href="img/crm/01-admin-dashboard.jpg" data-lb><img src="img/crm/01-admin-dashboard-sm.jpg" alt="Admin dashboard: every shop at a glance" loading="lazy"></a>
+<a href="img/crm/03-multi-tenant-shops.jpg" data-lb><img src="img/crm/03-multi-tenant-shops-sm.jpg" alt="Every shop is its own tenant" loading="lazy"></a>
+<a href="img/crm/02-system-monitoring.jpg" data-lb><img src="img/crm/02-system-monitoring-sm.jpg" alt="System health every 15 minutes" loading="lazy"></a>
+<a href="img/crm/04-pipeline.jpg" data-lb><img src="img/crm/04-pipeline-sm.jpg" alt="Pipeline: who's waiting on a reply" loading="lazy"></a>
+<a href="img/crm/05-job-page.jpg" data-lb><img src="img/crm/05-job-page-sm.jpg" alt="Everything about a job on one page" loading="lazy"></a>
+<a href="img/crm/06-inbox.jpg" data-lb><img src="img/crm/06-inbox-sm.jpg" alt="One inbox for every channel" loading="lazy"></a>
+<a href="img/crm/07-calendar.jpg" data-lb><img src="img/crm/07-calendar-sm.jpg" alt="Bookings across calendars" loading="lazy"></a>
+<a href="img/crm/08-reports.jpg" data-lb><img src="img/crm/08-reports-sm.jpg" alt="Which channels bring the money" loading="lazy"></a>
+<a href="img/crm/09-automation-builder.jpg" data-lb><img src="img/crm/09-automation-builder-sm.jpg" alt="Visual automation builder" loading="lazy"></a>
     </div>
-
     <div class="clips">
-      <div class="clip">
-        <h3>Shop tour (42 sec)</h3>
-        <video controls preload="none" playsinline muted poster="img/crm/04-pipeline-sm.jpg"><source src="video/crm-tour.mp4" type="video/mp4"></video>
-      </div>
-      <div class="clip">
-        <h3>Automation builder (37 sec)</h3>
-        <video controls preload="none" playsinline muted poster="img/crm/09-automation-builder-sm.jpg"><source src="video/crm-automation-builder.mp4" type="video/mp4"></video>
-      </div>
+      <div><h3>Shop tour, 42 seconds</h3><video controls preload="none" playsinline muted poster="img/crm/04-pipeline-sm.jpg"><source src="video/crm-tour.mp4" type="video/mp4"></video></div>
+      <div><h3>Automation builder, 37 seconds</h3><video controls preload="none" playsinline muted poster="img/crm/09-automation-builder-sm.jpg"><source src="video/crm-automation-builder.mp4" type="video/mp4"></video></div>
     </div>
-    <p class="note">Live demo available on request.</p>
+    <p class="note">A live demo is available on request.</p>
   </div>
 </section>
 
-<dialog class="lb" id="lb"><button type="button" aria-label="Close" onclick="this.parentElement.close()">×</button><img alt=""></dialog>
-
-<section id="tools" class="tools">
-  <div class="wrap">
-    <div class="kicker">App I built</div>
-    <h2>Website Auditor</h2>
-    <p class="lead">QA and monitoring for Duda websites, used daily by an agency's QA team. 800 sites audited, ~700 monitored. Client project: names, domains and numbers below are changed.</p>
-
-    <div class="crm-top">
-      <div class="player">
-        <video controls preload="none" playsinline muted poster="img/auditor/tour-poster.jpg">
-          <source src="video/auditor-tour.mp4" type="video/mp4">
-        </video>
-      </div>
+<section id="auditor" class="app light">
+  <div class="w">
+    <div class="head"><h2>Website Auditor</h2><p>QA and monitoring for Duda websites, used daily by an agency's QA team: 800 sites audited and about 700 monitored. Names, domains and numbers shown are changed.</p></div>
+    <div class="top">
+      <div class="player"><video controls preload="none" playsinline muted poster="img/auditor/tour-poster.jpg"><source src="video/auditor-tour.mp4" type="video/mp4"></video></div>
       <div>
         <ul class="points">
-          <li><b>Every page, every device:</b> one scan checks desktop, tablet and mobile for wrong business details, spelling, grammar, links, contrast and SEO basics.</li>
-          <li><b>AI double-checks each finding</b> against the business info (another business's phone, a misspelled name, buttons that open the wrong page) for fewer false alarms.</li>
-          <li><b>Proof for every issue:</b> found vs. expected, and "Show on page" opens the page with the problem outlined in red.</li>
-          <li><b>Monitors ~700 live sites:</b> each is re-read after every Duda publish and at least every 30 days, with domain checks and a daily Slack report.</li>
-          <li><b>Team workflow:</b> a first-in-first-out task queue, client tickets, projects and downloadable reports.</li>
-          <li>Found editorial-use-only Shutterstock photos on 25 of the first 800 sites, so they could be replaced before a licensing claim.</li>
+          <li><b>Every page, every device.</b> One scan checks desktop, tablet and mobile for wrong business details, spelling, grammar, links, contrast and SEO basics.</li>
+          <li><b>AI double-checks each finding</b> against the business info, such as another business's phone or a misspelled name, for fewer false alarms.</li>
+          <li><b>Proof for every issue:</b> what was found against what was expected, and the page itself with the problem outlined in red.</li>
+          <li><b>About 700 live sites watched.</b> Each is read again after every Duda publish and at least every 30 days, with domain checks and a daily Slack report.</li>
+          <li><b>Team workflow:</b> a first-in, first-out task queue, client tickets, projects and reports to hand over.</li>
+          <li>It found editorial-use-only Shutterstock photos on 25 of the first 800 sites, so they could be replaced before a licensing claim.</li>
         </ul>
-        <div class="stack"><span>JavaScript</span><span>Headless Chrome</span><span>Duda API</span><span>Supabase</span><span>Vercel</span><span>Claude / OpenAI APIs</span><span>Slack</span></div>
+        <div class="stack"><span>JavaScript</span><span>Headless Chrome</span><span>Duda API</span><span>Supabase</span><span>Vercel</span><span>Claude and OpenAI APIs</span><span>Slack</span></div>
       </div>
     </div>
-
     <div class="gallery g4">
-      <a href="img/auditor/01-what-needs-you-today.jpg" data-lb><img src="img/auditor/01-what-needs-you-today-sm.jpg" alt="Dashboard: what needs you today" loading="lazy"></a>
-      <a href="img/auditor/02-shared-queue.jpg" data-lb><img src="img/auditor/02-shared-queue-sm.jpg" alt="Tasks: a shared queue for the team" loading="lazy"></a>
-      <a href="img/auditor/03-every-audit.jpg" data-lb><img src="img/auditor/03-every-audit-sm.jpg" alt="Audits: every audit in one table" loading="lazy"></a>
-      <a href="img/auditor/04-ai-reads-every-page.jpg" data-lb><img src="img/auditor/04-ai-reads-every-page-sm.jpg" alt="AI reads every page" loading="lazy"></a>
-      <a href="img/auditor/05-every-page-every-device.jpg" data-lb><img src="img/auditor/05-every-page-every-device-sm.jpg" alt="Scan: every page, every device" loading="lazy"></a>
-      <a href="img/auditor/06-design-polish.jpg" data-lb><img src="img/auditor/06-design-polish-sm.jpg" alt="Design polish: fonts and photos that slipped" loading="lazy"></a>
-      <a href="img/auditor/07-technical-seo.jpg" data-lb><img src="img/auditor/07-technical-seo-sm.jpg" alt="Technical SEO: what search engines and AI read" loading="lazy"></a>
-      <a href="img/auditor/08-finding-with-proof.jpg" data-lb><img src="img/auditor/08-finding-with-proof-sm.jpg" alt="Audit items: every finding, with proof" loading="lazy"></a>
-      <a href="img/auditor/09-wrong-phone-caught.jpg" data-lb><img src="img/auditor/09-wrong-phone-caught-sm.jpg" alt="A wrong phone number, caught" loading="lazy"></a>
-      <a href="img/auditor/10-show-on-page.jpg" data-lb><img src="img/auditor/10-show-on-page-sm.jpg" alt="Show on page: straight to the spot" loading="lazy"></a>
-      <a href="img/auditor/11-audit-report.jpg" data-lb><img src="img/auditor/11-audit-report-sm.jpg" alt="Audit report: every scan on the record" loading="lazy"></a>
-      <a href="img/auditor/12-download-report.jpg" data-lb><img src="img/auditor/12-download-report-sm.jpg" alt="Downloadable report to hand over" loading="lazy"></a>
-      <a href="img/auditor/13-live-sites.jpg" data-lb><img src="img/auditor/13-live-sites-sm.jpg" alt="Websites: every live site scanned on its own" loading="lazy"></a>
-      <a href="img/auditor/14-projects.jpg" data-lb><img src="img/auditor/14-projects-sm.jpg" alt="Projects: every build, phase by phase" loading="lazy"></a>
-      <a href="img/auditor/15-customers.jpg" data-lb><img src="img/auditor/15-customers-sm.jpg" alt="Customers: one profile per customer" loading="lazy"></a>
-      <a href="img/auditor/16-client-tickets.jpg" data-lb><img src="img/auditor/16-client-tickets-sm.jpg" alt="Client tickets: change requests, tracked" loading="lazy"></a>
-      <a href="img/auditor/17-lead-analysis.jpg" data-lb><img src="img/auditor/17-lead-analysis-sm.jpg" alt="Lead analysis: forms that went quiet" loading="lazy"></a>
-      <a href="img/auditor/18-leaderboards.jpg" data-lb><img src="img/auditor/18-leaderboards-sm.jpg" alt="Leaderboards: who gets the most" loading="lazy"></a>
-      <a href="img/auditor/19-trends.jpg" data-lb><img src="img/auditor/19-trends-sm.jpg" alt="Trends: domain health and growth" loading="lazy"></a>
-      <a href="img/auditor/20-settings.jpg" data-lb><img src="img/auditor/20-settings-sm.jpg" alt="Settings: team, roles and integrations" loading="lazy"></a>
+<a href="img/auditor/01-what-needs-you-today.jpg" data-lb><img src="img/auditor/01-what-needs-you-today-sm.jpg" alt="What needs you today" loading="lazy"></a>
+<a href="img/auditor/02-shared-queue.jpg" data-lb><img src="img/auditor/02-shared-queue-sm.jpg" alt="A shared queue for the team" loading="lazy"></a>
+<a href="img/auditor/03-every-audit.jpg" data-lb><img src="img/auditor/03-every-audit-sm.jpg" alt="Every audit in one table" loading="lazy"></a>
+<a href="img/auditor/04-ai-reads-every-page.jpg" data-lb><img src="img/auditor/04-ai-reads-every-page-sm.jpg" alt="AI reads every page" loading="lazy"></a>
+<a href="img/auditor/05-every-page-every-device.jpg" data-lb><img src="img/auditor/05-every-page-every-device-sm.jpg" alt="Every page, every device" loading="lazy"></a>
+<a href="img/auditor/06-design-polish.jpg" data-lb><img src="img/auditor/06-design-polish-sm.jpg" alt="Fonts and photos that slipped" loading="lazy"></a>
+<a href="img/auditor/07-technical-seo.jpg" data-lb><img src="img/auditor/07-technical-seo-sm.jpg" alt="What search engines and AI read" loading="lazy"></a>
+<a href="img/auditor/08-finding-with-proof.jpg" data-lb><img src="img/auditor/08-finding-with-proof-sm.jpg" alt="Every finding, with proof" loading="lazy"></a>
+<a href="img/auditor/09-wrong-phone-caught.jpg" data-lb><img src="img/auditor/09-wrong-phone-caught-sm.jpg" alt="A wrong phone number, caught" loading="lazy"></a>
+<a href="img/auditor/10-show-on-page.jpg" data-lb><img src="img/auditor/10-show-on-page-sm.jpg" alt="Straight to the spot" loading="lazy"></a>
+<a href="img/auditor/11-audit-report.jpg" data-lb><img src="img/auditor/11-audit-report-sm.jpg" alt="Every scan on the record" loading="lazy"></a>
+<a href="img/auditor/12-download-report.jpg" data-lb><img src="img/auditor/12-download-report-sm.jpg" alt="A report to hand over" loading="lazy"></a>
+<a href="img/auditor/13-live-sites.jpg" data-lb><img src="img/auditor/13-live-sites-sm.jpg" alt="Every live site, scanned on its own" loading="lazy"></a>
+<a href="img/auditor/14-projects.jpg" data-lb><img src="img/auditor/14-projects-sm.jpg" alt="Every build, phase by phase" loading="lazy"></a>
+<a href="img/auditor/15-customers.jpg" data-lb><img src="img/auditor/15-customers-sm.jpg" alt="One profile per customer" loading="lazy"></a>
+<a href="img/auditor/16-client-tickets.jpg" data-lb><img src="img/auditor/16-client-tickets-sm.jpg" alt="Change requests, tracked" loading="lazy"></a>
+<a href="img/auditor/17-lead-analysis.jpg" data-lb><img src="img/auditor/17-lead-analysis-sm.jpg" alt="Forms that went quiet" loading="lazy"></a>
+<a href="img/auditor/18-leaderboards.jpg" data-lb><img src="img/auditor/18-leaderboards-sm.jpg" alt="Who gets the most" loading="lazy"></a>
+<a href="img/auditor/19-trends.jpg" data-lb><img src="img/auditor/19-trends-sm.jpg" alt="Domain health and growth" loading="lazy"></a>
+<a href="img/auditor/20-settings.jpg" data-lb><img src="img/auditor/20-settings-sm.jpg" alt="Team, roles and integrations" loading="lazy"></a>
     </div>
-
-    <div class="tool" style="margin-top:40px">
-      <h3>Lead Source Tracker</h3>
-      <div class="meta">Duda custom widget · paid add-on on 250 client sites</div>
-      <ul>
-        <li>Attaches UTM tags, Google Ads click IDs, landing page and referrer to every form submission.</li>
-        <li>Shows which ad, search or post produced each lead. Hand-written JavaScript, HTML and CSS.</li>
-      </ul>
-    </div>
+    <div class="widget"><h3>Lead Source Tracker</h3><p>A Duda custom widget, sold as a paid add-on and running on 250 client sites. It attaches UTM tags, Google Ads click IDs, the landing page and the referrer to every form, so each lead shows the ad, search or post behind it. Written by hand in JavaScript, HTML and CSS.</p></div>
   </div>
 </section>
 
 <section id="experience">
-  <div class="wrap two">
+  <div class="w two">
     <div>
-      <div class="kicker">Experience</div>
-      <h2>Where I've worked</h2>
-      <div class="job"><b>Freelance Duda Developer</b><span class="meta">U.S. digital agencies and businesses · 2020 – present</span>Duda builds, custom widgets and code, CRM integrations (Duda API, webhooks, GoHighLevel, Zapier, Make), QA and change requests.</div>
-      <div class="job"><b>Senior Website Supervisor</b><span class="meta">Personiv/Thryv · 2019 – 2020</span>Led 14 senior web designers building U.S. small-business websites against client SLAs.</div>
-      <div class="job"><b>Webmaster</b><span class="meta">Personiv/Thryv · 2017 – 2019</span>Cut website production errors by 90% in one year with guidelines, training and QA checks.</div>
-      <div class="job"><b>Website Supervisor · Web Designer</b><span class="meta">Personiv/Thryv · 2014 – 2017</span>Built one full website a day plus three or more change tickets; later ran a 12-designer project.</div>
+      <div class="head" style="margin-bottom:20px"><h2>Experience</h2></div>
+      <div class="job"><h3>Freelance Duda Developer</h3><span class="when">U.S. digital agencies and businesses, 2020 to now</span>Duda builds, custom widgets and code, CRM integrations (Duda API, webhooks, GoHighLevel, Zapier, Make), QA and change requests.</div>
+      <div class="job"><h3>Senior Website Supervisor, Personiv/Thryv</h3><span class="when">2019 to 2020</span>Led 14 senior web designers building U.S. small-business websites against client SLAs.</div>
+      <div class="job"><h3>Webmaster, Personiv/Thryv</h3><span class="when">2017 to 2019</span>Cut website production errors by 90% in one year with guidelines, training and QA checks.</div>
+      <div class="job"><h3>Website Supervisor and Web Designer, Personiv/Thryv</h3><span class="when">2014 to 2017</span>Built one full website a day plus three or more change tickets, then ran a 12-designer project.</div>
     </div>
     <div>
-      <div class="kicker">Skills</div>
-      <h2>Toolkit</h2>
-      <div class="skillrow"><h4>Duda</h4><div class="pills"><span class="pill">Site builds &amp; templates</span><span class="pill">Custom widgets</span><span class="pill">Custom code</span><span class="pill">Duda API</span><span class="pill">Responsive design</span></div></div>
-      <div class="skillrow"><h4>Code</h4><div class="pills"><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JavaScript</span><span class="pill">REST APIs</span><span class="pill">Webhooks</span></div></div>
-      <div class="skillrow"><h4>QA &amp; SEO</h4><div class="pills"><span class="pill">Cross-device testing</span><span class="pill">On-page SEO</span><span class="pill">Schema markup</span><span class="pill">Lighthouse</span><span class="pill">WCAG basics</span></div></div>
-      <div class="skillrow"><h4>Automation</h4><div class="pills"><span class="pill">GoHighLevel</span><span class="pill">Zapier</span><span class="pill">Make</span><span class="pill">n8n</span></div></div>
+      <div class="head" style="margin-bottom:20px"><h2>Toolkit</h2></div>
+      <div class="skill"><h3>Duda</h3><div class="pills"><span>Site builds and templates</span><span>Custom widgets</span><span>Custom code</span><span>Duda API</span><span>Responsive design</span></div></div>
+      <div class="skill"><h3>Code</h3><div class="pills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>REST APIs</span><span>Webhooks</span></div></div>
+      <div class="skill"><h3>QA and SEO</h3><div class="pills"><span>Cross-device testing</span><span>On-page SEO</span><span>Schema markup</span><span>Lighthouse</span><span>WCAG basics</span></div></div>
+      <div class="skill"><h3>Automation</h3><div class="pills"><span>GoHighLevel</span><span>Zapier</span><span>Make</span><span>n8n</span></div></div>
     </div>
   </div>
 </section>
 
 <section id="contact" class="contact">
-  <div class="wrap">
-    <h2>Need Duda help?</h2>
-    <p>I'm available for remote Duda builds, custom code and QA, full-time or as a contractor. I work U.S. hours from the Philippines and am happy to start with a paid test page.</p>
-    <div class="cta">
-      <a class="btn primary" href="mailto:regencia.reymark28@gmail.com">regencia.reymark28@gmail.com</a>
-      <a class="btn ghost" href="https://www.linkedin.com/in/reymark-regencia/" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn ghost" href="Reymark-Regencia-CV-Duda.pdf" target="_blank" rel="noopener">CV (PDF)</a>
-    </div>
+  <div class="w">
+    <div class="head"><h2>Need Duda help?</h2><p>I'm available for remote Duda builds, custom code and QA, full-time or as a contractor. I work U.S. hours from the Philippines and I'm happy to start with a paid test page.</p></div>
+    <a class="btn solid" href="mailto:regencia.reymark28@gmail.com">regencia.reymark28@gmail.com</a><a class="btn ghost" href="https://www.linkedin.com/in/reymark-regencia/" target="_blank" rel="noopener">LinkedIn</a><a class="btn ghost" href="Reymark-Regencia-CV-Duda.pdf" target="_blank" rel="noopener">CV (PDF)</a>
   </div>
 </section>
 
-<footer>© 2026 Reymark Regencia · Website screenshots show sites I built for agency clients. CRM screens use changed names and data.</footer>
+<footer><div class="w">© 2026 Reymark Regencia. Website screenshots show sites I built for agency clients. CRM and Auditor screens use changed names and data.</div></footer>
 
+<dialog class="lb" id="lb"><button type="button" aria-label="Close">×</button><img alt=""></dialog>
+<script type="module" src="wall3d.js"></script>
 <script>
 (function(){
   var lb=document.getElementById('lb'); if(!lb||!lb.showModal) return;
   var img=lb.querySelector('img');
+  lb.querySelector('button').addEventListener('click',function(){lb.close();});
   document.querySelectorAll('a[data-lb]').forEach(function(a){
     a.addEventListener('click',function(e){e.preventDefault();img.src=a.getAttribute('href');img.alt=a.querySelector('img').alt;lb.showModal();});
   });
   lb.addEventListener('click',function(e){if(e.target===lb) lb.close();});
 })();
 </script>
-
 </body>
 </html>
