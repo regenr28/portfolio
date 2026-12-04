@@ -123,7 +123,64 @@ dialog.lb{border:none;padding:0;background:transparent;max-width:min(1200px,94vw
 dialog.lb::backdrop{background:rgba(8,12,30,.88)}
 dialog.lb img{display:block;width:100%;height:auto;border-radius:10px}
 dialog.lb button{position:absolute;top:10px;right:10px;background:#fff;color:var(--ink);border:none;border-radius:999px;width:38px;height:38px;font-size:22px;cursor:pointer}
+/* scroll stories */
+.story{position:relative;margin:6px 0 80px;width:min(1400px,calc(100vw - 48px));margin-left:calc(50% - min(700px,50vw - 24px))}
+.story.on{height:calc(var(--n) * 78vh + 100vh)}
+.stage{display:grid;grid-template-columns:300px minmax(0,1fr);gap:44px;align-items:center}
+.story.on .stage{position:sticky;top:0;height:100vh;height:100svh}
+.frame{position:relative;width:100%;border-radius:14px;overflow:hidden;background:#E8EAF3;box-shadow:0 24px 60px rgba(5,10,40,.28),0 0 0 1px rgba(15,26,61,.08)}
+.story.on .frame{aspect-ratio:16/10;width:min(100%,calc((100svh - 110px) * 1.6));justify-self:center}
+.app .frame{box-shadow:0 24px 60px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.08)}
+.layer img{display:block;width:100%;height:auto}
+.story.on .layers{position:absolute;inset:0}
+.story.on .layer{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform,opacity}
+.layer svg{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible}
+.story:not(.on) .layer svg{display:none}
+.layer .tr path,.layer .ring path{fill:none;stroke-dasharray:1 1;stroke-linecap:round;stroke-linejoin:round}
+.layer .u{stroke:rgba(15,26,61,.32);stroke-width:var(--su)}
+.layer .o{stroke:#FFC93C;stroke-width:var(--sw)}
+.layer .dot{fill:#FFC93C;stroke:#0F1A3D}
+.frame .dim{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.frame .dim path{fill:#0F1A3D}
+.cap .count{font-size:14px;font-weight:700;margin:0 0 12px;opacity:.65}
+.story:not(.on) .count,.story:not(.on) .bar{display:none}
+.steps{list-style:none;margin:0;padding:0;display:grid}
+.story.on .steps li{grid-area:1/1;opacity:0;transform:translateY(12px);font-size:21px;line-height:1.45;letter-spacing:-.2px;pointer-events:none}
+.story.ready .steps li{transition:opacity .35s,transform .5s cubic-bezier(.2,.7,.2,1)}
+.story.on .steps li.now{opacity:1;transform:none;pointer-events:auto}
+.story:not(.on) .steps li{margin-bottom:8px}
+.story:not(.on) .stage{grid-template-columns:1fr 1.6fr}
+.app:not(.light) .steps li{color:#fff}
+.bar{height:3px;border-radius:3px;background:rgba(127,135,170,.3);margin-top:24px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--co);transform-origin:0 50%;transform:scaleX(0)}
+.app:not(.light) .bar i{background:#FFC93C}
+@media (prefers-reduced-motion:reduce){.story.on .steps li{transition:none}}
+@media (max-width:860px){
+  .story{width:auto;margin-left:0}
+  .stage,.story:not(.on) .stage{grid-template-columns:1fr;gap:20px}
+  .story.on .stage{align-content:center}
+  .story.on .frame{aspect-ratio:4/3;width:min(100%,calc((100svh - 250px) * 1.333))}
+  .cap{order:2}
+  .story.on .steps li{font-size:17px}
+  .cap .count{margin-bottom:6px}
+  .bar{margin-top:14px}
+}
+#automations{background:#fff}
+
+/* small touches */
+.mo .site .desk{opacity:0;transform:translateY(40px);transition:opacity .7s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+.mo .site .mob{opacity:0;transform:translateX(34px);transition:opacity .6s ease .35s,transform .9s cubic-bezier(.2,.7,.2,1) .35s}
+.mo .site.in .desk,.mo .site.in .mob{opacity:1;transform:none}
+.mo .gallery a{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0) * 45ms)}
+.mo .gallery.in a{opacity:1;transform:none}
+
+/* test mode for screenshots */
+body.t header,body.t .strip,body.t footer,body.t section:not(.t-on),body.t .t-on .head,body.t .t-on .top,body.t .t-on .gallery,body.t .t-on .clips,body.t .t-on .note,body.t .t-on .widget,body.t .t-on .after{display:none}
+body.t section{padding:0}
+body.t .story{height:100vh!important;margin-top:0;margin-bottom:0}
+body.t .story .stage{position:relative}
 </style>
+<script>if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.className+=' mo';</script>
 </head>
 <body>
 
@@ -134,7 +191,7 @@ dialog.lb button{position:absolute;top:10px;right:10px;background:#fff;color:var
     <div class="c2"><img src="img/waxed-desktop.jpg" alt=""><img src="img/allamerican-desktop.jpg" alt=""><img src="img/chicago-desktop.jpg" alt=""></div>
   </div>
   <div class="w">
-    <nav><a class="me" href="#">Reymark Regencia</a><div class="links"><a href="#websites">Websites</a><a href="#crm">CRM</a><a href="#auditor">Auditor</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
+    <nav><a class="me" href="#">Reymark Regencia</a><div class="links"><a href="#websites">Websites</a><a href="#crm">CRM</a><a href="#automations">Automations</a><a href="#auditor">Auditor</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
     <h1>Duda sites, built and checked.</h1>
     <p>Web designer and developer for U.S. agencies since 2014. Custom code, custom widgets and careful QA, delivered on U.S. hours from the Philippines.</p>
     <a class="btn solid" href="#websites">See the work</a><a class="btn ghost" href="Reymark-Regencia-CV-Duda.pdf" target="_blank" rel="noopener">Download CV</a>
@@ -185,6 +242,22 @@ dialog.lb button{position:absolute;top:10px;right:10px;background:#fff;color:var
 <section id="crm" class="app">
   <div class="w">
     <div class="head"><h2>And the tools behind them</h2><p>Reymark CRM is a multi-tenant sales CRM for auto-detailing shops that I designed and built end to end. It's a client project, so the shop names, customers and numbers shown are changed.</p></div>
+    <div class="story" data-story="crm" style="--n:6">
+      <div class="stage">
+        <div class="cap"><p class="count">1 of 6</p>
+      <ol class="steps">
+        <li>A new lead arrives. Texts, email, chat, calls and website forms all land in one inbox, and each one shows how long the customer has been waiting.</li>
+        <li>Open one and the side panel shows how they found the shop: a website form, from Google Ads. Then every step after it: first reply, price, booking and payment.</li>
+        <li>The pipeline shows every job by stage, and warns when a new lead has waited longer than the shop's late time.</li>
+        <li>Each stage carries its money, $51,493 in progress across 56 jobs, and anyone still waiting on a first reply is tagged Late.</li>
+        <li>Reports show which channels bring the leads, and which bring the revenue.</li>
+        <li>Organic search: 15 leads and $6,535 captured. Paid search: 12 leads and $1,730. That's the number a shop needs before it spends more on ads.</li>
+      </ol>
+        <div class="bar"><i></i></div></div>
+        <div class="frame"><div class="layers"><div class="layer" data-l="inbox"><img src="img/story/crm-inbox.jpg" alt="Reymark CRM inbox with website form leads"></div></div></div>
+      </div>
+    </div>
+
     <div class="top">
       <div class="player"><video controls preload="none" playsinline poster="img/crm/commercial-poster.jpg"><source src="crm-commercial.mp4" type="video/mp4"></video></div>
       <div>
@@ -219,9 +292,51 @@ dialog.lb button{position:absolute;top:10px;right:10px;background:#fff;color:var
   </div>
 </section>
 
+<section id="automations">
+  <div class="w">
+    <div class="head"><h2>Automations</h2><p>Most integration work is getting two systems to agree. Scroll through a real flow from my CRM's automation builder: GoHighLevel sends a contact, and the flow decides what to add, change or skip.</p></div>
+    <div class="story" data-story="auto" style="--n:9">
+      <div class="stage">
+        <div class="cap"><p class="count">1 of 9</p>
+      <ol class="steps">
+        <li>This is the automation builder inside my CRM. Steps are dragged from the left onto the canvas, and each one is set up in the panel on the right.</li>
+        <li>Here's a real flow, “GHL → CRM: contact sync”. It keeps customers and their vehicles the same in GoHighLevel and the CRM.</li>
+        <li>A webhook from GoHighLevel starts it, and a code step cleans the contact before anything is saved.</li>
+        <li>“Sync it?” checks whether this contact should come across at all.</li>
+        <li>If not, it replies to the webhook with “Skipped”, so GoHighLevel gets an answer either way.</li>
+        <li>If yes, it finds the customer or adds a new one, then copies GHL's details onto the record.</li>
+        <li>It looks up the customer's vehicles, and a code step works out what to do with the vehicle GHL sent.</li>
+        <li>Then it adds the vehicle, changes the existing one, or does nothing when they already match.</li>
+        <li>One webhook in, three possible outcomes, and every run is kept in the run history. I build the same kind of flow in Zapier, Make, n8n and GoHighLevel workflows.</li>
+      </ol>
+        <div class="bar"><i></i></div></div>
+        <div class="frame"><div class="layers"><div class="layer" data-l="app"><img src="img/story/bld-app.jpg" alt="The automation builder in Reymark CRM, showing the GHL contact sync flow"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="auditor" class="app light">
   <div class="w">
     <div class="head"><h2>Website Auditor</h2><p>QA and monitoring for Duda websites, used daily by an agency's QA team: 800 sites audited and about 700 monitored. Names, domains and numbers shown are changed.</p></div>
+    <div class="story" data-story="aud" style="--n:8">
+      <div class="stage">
+        <div class="cap"><p class="count">1 of 8</p>
+      <ol class="steps">
+        <li>The team starts here: what needs them today, across every audit and live site.</li>
+        <li>289 spots on live sites show another business's phone, email, address or name. Those get fixed first.</li>
+        <li>A scan opens every page on desktop, tablet and phone, and checks links, images, contrast and the business details.</li>
+        <li>Then AI reads each page against the business info. On this site it read 135 pages and found 42 more issues.</li>
+        <li>Every finding comes with proof: what was found and what was expected. Here, “Brightwaters” in the SEO title against “Brightwater Coating Co.”</li>
+        <li>Or a phone button that shows one number but dials another.</li>
+        <li>One click opens the real page with the problem outlined in red.</li>
+        <li>Here it's an old phone number inside a paragraph on the undercoating page.</li>
+      </ol>
+        <div class="bar"><i></i></div></div>
+        <div class="frame"><div class="layers"><div class="layer" data-l="dash"><img src="img/story/aud-dashboard.jpg" alt="Website Auditor home screen"></div></div></div>
+      </div>
+    </div>
+
     <div class="top">
       <div class="player"><video controls preload="none" playsinline muted poster="img/auditor/tour-poster.jpg"><source src="auditor-tour.mp4" type="video/mp4"></video></div>
       <div>
@@ -292,6 +407,7 @@ dialog.lb button{position:absolute;top:10px;right:10px;background:#fff;color:var
 
 <dialog class="lb" id="lb"><button type="button" aria-label="Close">×</button><img alt=""></dialog>
 <script type="module" src="wall3d.js"></script>
+<script src="story.js" defer></script>
 <script>
 (function(){
   var lb=document.getElementById('lb'); if(!lb||!lb.showModal) return;
@@ -301,6 +417,12 @@ dialog.lb button{position:absolute;top:10px;right:10px;background:#fff;color:var
     a.addEventListener('click',function(e){e.preventDefault();img.src=a.getAttribute('href');img.alt=a.querySelector('img').alt;lb.showModal();});
   });
   lb.addEventListener('click',function(e){if(e.target===lb) lb.close();});
+})();
+(function(){
+  if(!document.documentElement.classList.contains('mo')||!('IntersectionObserver' in window)) return;
+  document.querySelectorAll('.gallery').forEach(function(g){g.querySelectorAll('a').forEach(function(a,i){a.style.setProperty('--i',i%8);});});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -12% 0px'});
+  document.querySelectorAll('.site,.gallery').forEach(function(x){io.observe(x);});
 })();
 </script>
 </body>
